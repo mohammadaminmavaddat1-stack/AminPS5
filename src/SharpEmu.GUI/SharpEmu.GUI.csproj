@@ -39,6 +39,7 @@ SPDX-License-Identifier: GPL-2.0-or-later
   <ItemGroup>
     <AvaloniaResource Include="Assets\Fonts\MaterialSymbolsRounded-400.ttf" />
     <AvaloniaResource Include="..\..\assets\images\AminPS5.ico" Link="Assets/AminPS5.ico" />
+    <AvaloniaResource Include="..\..\assets\images\AminPS5.png" Link="Assets/AminPS5.png" />
     <AvaloniaResource Include="..\..\assets\images\github.png" Link="Assets/github.png" />
     <AvaloniaResource Include="..\..\assets\images\discord.png" Link="Assets/discord.png" />
     <AvaloniaResource Include="..\..\assets\images\update-icon.png" Link="Assets/update-icon.png" />

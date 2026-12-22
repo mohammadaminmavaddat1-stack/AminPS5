@@ -15,7 +15,7 @@ SPDX-License-Identifier: GPL-2.0-or-later
         WindowStartupLocation="CenterScreen"
         Background="{StaticResource BgBrush}"
         WindowDecorations="None"
-        Icon="avares://SharpEmu.GUI/Assets/AminPS5.ico"
+        Icon="avares://SharpEmu.GUI/Assets/AminPS5.png"
         KeyDown="OnKeyDown">
 
   <Window.Resources>
@@ -67,7 +67,7 @@ SPDX-License-Identifier: GPL-2.0-or-later
           ColumnDefinitions="*,Auto"
           Background="{StaticResource ChromeBrush}">
       <StackPanel x:Name="TitleBarBrand" Orientation="Horizontal" Spacing="10" Margin="16,0" VerticalAlignment="Center">
-        <Image Source="avares://SharpEmu.GUI/Assets/AminPS5.ico" Width="20" Height="20"
+        <Image Source="avares://SharpEmu.GUI/Assets/AminPS5.png" Width="20" Height="20"
                VerticalAlignment="Center"
                RenderOptions.BitmapInterpolationMode="HighQuality" />
         <TextBlock Text="AminPS5" FontSize="{StaticResource FontSizeDescription}" FontWeight="SemiBold" VerticalAlignment="Center" />
