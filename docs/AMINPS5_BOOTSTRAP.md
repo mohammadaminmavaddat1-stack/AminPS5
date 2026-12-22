@@ -26,30 +26,40 @@ This repository must not include copyrighted PlayStation firmware, encryption ke
 
 ## Windows development environment
 
-The upstream repository pins its .NET SDK in `global.json` (currently 10.0.103 with `latestFeature` roll-forward). Install a compatible .NET 10 SDK before building.
-
-Required baseline tools:
 - Windows x64
-- Git
-- GitHub CLI (`gh`) authenticated to the account that owns the fork
-- .NET 10 SDK compatible with `global.json`
-- Current GPU driver with Vulkan support
+- Git 2.55.0
+- GitHub CLI 2.102.0
+- .NET SDK 10.0.405
+- NVIDIA GeForce RTX 3050 Laptop GPU, driver 621.47, 4 GB VRAM
+- Windows Vulkan loader present
+
+The upstream repository pins .NET SDK 10.0.103 in `global.json` with `latestFeature` roll-forward. The installed 10.0.405 SDK is accepted by that policy.
 
 CMake and Ninja are not part of the initial build path: SharpEmu is a C#/.NET solution. Do not install extra native build tools unless a documented dependency requires them.
 
-## First verification commands
+## Windows baseline commands
 
-Run from this directory after the SDK is installed:
+Run from the repository root:
 
 ```powershell
-dotnet --list-sdks
-dotnet restore SharpEmu.slnx
-dotnet build SharpEmu.slnx --configuration Release
-dotnet test SharpEmu.slnx --configuration Release
+dotnet restore SharpEmu.slnx -p:RuntimeIdentifiers=win-x64 -p:NuGetAudit=false
+dotnet build SharpEmu.slnx --configuration Release --no-restore -p:RuntimeIdentifiers=win-x64 -p:NuGetAudit=false -p:SharpEmuDemoTag=
+dotnet test SharpEmu.slnx --configuration Release --no-build --no-restore -p:RuntimeIdentifiers=win-x64 -p:NuGetAudit=false -p:SharpEmuDemoTag=
 ```
 
-Record the actual output. A successful build is not proof that a commercial game boots or renders correctly.
+The Windows-only runtime identifier avoids restoring Linux runtime packs on this Windows development machine. The empty `SharpEmuDemoTag` skips the optional upstream demo package download during this baseline build.
+
+## Verified baseline
+
+- NuGet restore: successful for the solution.
+- Release build: successful, 0 errors, 12 warnings.
+- SourceGenerators tests: 36 passed, 0 skipped.
+- ShaderCompiler tests: 2,658 passed, 1 skipped.
+- Libs tests: 11,827 passed, 89 skipped.
+- Total: 14,521 passed, 90 skipped, 0 failed.
+
+Skipped tests are upstream-declared skips, including tests requiring optional fixtures or native/device paths. No commercial game boot or gameplay test has been performed.
 
 ## Scope of the bootstrap
 
-This initial fork setup does not change emulator behavior. First establish a reproducible Windows build and test baseline. Any later code change should be narrow, reviewed against upstream conventions, and accompanied by tests where behavior changes.
+This initial fork setup does not change emulator behavior. The unmodified upstream solution now has a verified Windows build and automated-test baseline. Any later code change should be narrow, reviewed against upstream conventions, and accompanied by tests where behavior changes.

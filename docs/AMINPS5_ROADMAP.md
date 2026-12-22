@@ -8,13 +8,20 @@ SPDX-License-Identifier: GPL-2.0-or-later
 ## Phase 0 - Fork and environment
 
 - [x] Create a GitHub fork of SharpEmu.
+- [x] Rename the fork to AminPS5.
 - [x] Clone the fork to `D:\AminPS5\source`.
 - [x] Configure `origin` (AminPS5) and `upstream` (SharpEmu).
-- [x] Create the `aminps5/bootstrap` working branch.
-- [ ] Install a .NET 10 SDK compatible with the upstream `global.json`.
-- [ ] Restore NuGet dependencies.
-- [ ] Build the unmodified upstream solution on this Windows machine.
-- [ ] Run the existing automated test suite and record the baseline.
+- [x] Create and push the `aminps5/bootstrap` working branch.
+- [x] Install a .NET 10 SDK compatible with the upstream `global.json`.
+- [x] Restore NuGet dependencies for Windows x64.
+- [x] Build the unmodified upstream solution in Release configuration.
+- [x] Run the existing automated test suite.
+
+### Baseline results
+
+- Release build: 0 errors, 12 warnings.
+- Tests: 14,521 passed, 90 skipped, 0 failed.
+- Commercial game execution: not tested.
 
 ## Phase 1 - Understand before modifying
 
