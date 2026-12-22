@@ -27,10 +27,11 @@ SPDX-License-Identifier: GPL-2.0-or-later
 
 - [x] Map the solution projects and their direct project-reference boundaries in `docs/AMINPS5_ARCHITECTURE.md`.
 - [x] Identify `SharpEmu.CLI/Program.cs` as the application entry point and confirm that the Avalonia GUI is hosted by the CLI executable.
-- [ ] Review upstream issues and release notes before choosing the first runtime code change.
+- [x] Review the latest upstream release and open issue themes before choosing a runtime code change.
+- [x] Fetch and compare `upstream/main` with the local branch; local is 6 commits ahead and 0 commits behind the fetched upstream main at `7683654d`.
 - [x] Keep upstream behavior and attribution intact during the identity work.
 
-The architecture map is based on the current solution/project files and CLI entry-point source. It is a navigation aid, not a compatibility assessment.
+The architecture map is based on the current solution/project files and CLI entry-point source. It is a navigation aid, not a compatibility assessment. The latest upstream release inspected was `v0.0.10-obsidian`; open issue themes include game-specific GPU/Vulkan crashes and compatibility reports. The current local machine uses an NVIDIA RTX 3050 Laptop GPU, so AMD-specific issue reports are not direct reproduction targets.
 
 ## Phase 2 - AminPS5 identity and user experience
 
