@@ -56,3 +56,13 @@ SPDX-License-Identifier: GPL-2.0-or-later
 - Do not make broad architecture changes before the baseline is understood.
 - Preserve GPL notices and upstream attribution.
 - Keep backups and commits before risky changes.
+
+## Phase 2 progress - 2026-12-22
+
+- [x] Change the main GUI window caption to AminPS5.
+- [x] Change the visible title-bar brand label to AminPS5.
+- [x] Preserve SharpEmu namespaces, assembly identities, resource paths, and upstream attribution.
+- [x] Build the full Release solution after the UI changes (0 errors; 10 warnings).
+- [x] Launch the Windows GUI and verify that the process remains responsive and the window caption begins with AminPS5.
+
+This is a limited display-branding change only. No emulator behavior, file-format handling, or compatibility logic was changed. The original upstream icon remains in place until a separate AminPS5 icon is designed and added.

@@ -1195,7 +1195,7 @@ public partial class MainWindow : Window
                 ? $" · {BuildInfo.CommitSha}"
                 : $" · UNOFFICIAL {BuildInfo.CommitSha}";
         VersionText.Text = display;
-        Title = $"SharpEmu {display}";
+        Title = $"AminPS5 {display}";
         ToolTip.SetTip(VersionText, BuildInfo.Banner);
     }
 

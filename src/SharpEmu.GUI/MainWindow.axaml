@@ -8,7 +8,7 @@ SPDX-License-Identifier: GPL-2.0-or-later
         xmlns:local="clr-namespace:SharpEmu.GUI"
         xmlns:settingsControls="using:SharpEmu.GUI.Controls.Settings"
         x:Class="SharpEmu.GUI.MainWindow"
-        Title="SharpEmu"
+        Title="AminPS5"
         Width="1280" Height="820"
         MinWidth="980" MinHeight="640"
         WindowState="Maximized"
@@ -70,7 +70,7 @@ SPDX-License-Identifier: GPL-2.0-or-later
         <Image Source="avares://SharpEmu.GUI/Assets/SharpEmu.ico" Width="20" Height="20"
                VerticalAlignment="Center"
                RenderOptions.BitmapInterpolationMode="HighQuality" />
-        <TextBlock Text="SharpEmu" FontSize="{StaticResource FontSizeDescription}" FontWeight="SemiBold" VerticalAlignment="Center" />
+        <TextBlock Text="AminPS5" FontSize="{StaticResource FontSizeDescription}" FontWeight="SemiBold" VerticalAlignment="Center" />
         <Border Classes="pill" MinHeight="22" CornerRadius="11" Padding="9,0">
           <TextBlock x:Name="VersionText" Text="v0.0.1" />
         </Border>
