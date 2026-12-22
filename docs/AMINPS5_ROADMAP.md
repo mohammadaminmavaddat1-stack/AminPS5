@@ -25,10 +25,12 @@ SPDX-License-Identifier: GPL-2.0-or-later
 
 ## Phase 1 - Understand before modifying
 
-- Map the CLI, GUI, core CPU, HLE, memory, Vulkan, shader, and audio projects.
-- Identify the current application entry point and existing configuration model.
-- Review upstream issues and release notes before choosing the first code change.
-- Keep upstream behavior and attribution intact.
+- [x] Map the solution projects and their direct project-reference boundaries in `docs/AMINPS5_ARCHITECTURE.md`.
+- [x] Identify `SharpEmu.CLI/Program.cs` as the application entry point and confirm that the Avalonia GUI is hosted by the CLI executable.
+- [ ] Review upstream issues and release notes before choosing the first runtime code change.
+- [x] Keep upstream behavior and attribution intact during the identity work.
+
+The architecture map is based on the current solution/project files and CLI entry-point source. It is a navigation aid, not a compatibility assessment.
 
 ## Phase 2 - AminPS5 identity and user experience
 
