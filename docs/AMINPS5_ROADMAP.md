@@ -64,5 +64,8 @@ SPDX-License-Identifier: GPL-2.0-or-later
 - [x] Preserve SharpEmu namespaces, assembly identities, resource paths, and upstream attribution.
 - [x] Build the full Release solution after the UI changes (0 errors; 10 warnings).
 - [x] Launch the Windows GUI and verify that the process remains responsive and the window caption begins with AminPS5.
+- [x] Create an AminPS5 application icon and title-bar logo asset.
+- [x] Reference the new icon in the Avalonia window and GUI resource project.
+- [x] Build the full Release solution after icon integration (0 errors; 12 warnings).
 
-This is a limited display-branding change only. No emulator behavior, file-format handling, or compatibility logic was changed. The original upstream icon remains in place until a separate AminPS5 icon is designed and added.
+The identity update remains limited to visual branding. No emulator behavior, file-format handling, or compatibility logic was changed. The custom icon assets are `assets/images/AminPS5.ico` and `assets/images/AminPS5.png`; `tools/Generate-AminPS5-Icon.ps1` documents how to regenerate them.
