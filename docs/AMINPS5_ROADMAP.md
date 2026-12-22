@@ -66,6 +66,8 @@ SPDX-License-Identifier: GPL-2.0-or-later
 - [x] Launch the Windows GUI and verify that the process remains responsive and the window caption begins with AminPS5.
 - [x] Create an AminPS5 application icon and title-bar logo asset.
 - [x] Reference the new icon in the Avalonia window and GUI resource project.
-- [x] Build the full Release solution after icon integration (0 errors; 12 warnings).
+- [x] Replace the executable's Windows ApplicationIcon and Win32Icon resources with the AminPS5 icon.
+- [x] Rebuild the full Release solution after the executable icon change (0 errors; 12 warnings).
+- [x] Extract the built executable's associated Windows icon successfully (32 × 32 system icon handle).
 
 The identity update remains limited to visual branding. No emulator behavior, file-format handling, or compatibility logic was changed. The custom icon assets are `assets/images/AminPS5.ico` and `assets/images/AminPS5.png`; `tools/Generate-AminPS5-Icon.ps1` documents how to regenerate them.
